@@ -1,0 +1,68 @@
+{
+  "kind": "build_request",
+  "title": "Fix No button dodge behavior and show confirmation-style rotating messages",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "text": "Fix the “No” button interaction so that every user attempt to click/tap/hover the “No” button reliably triggers a dodge/move to a new on-screen position (desktop and mobile).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Right now no is climed it showing good choice and no is not moving"
+        ]
+      },
+      "acceptanceCriteria": [
+        "On desktop, moving the mouse onto the “No” button causes it to move away to a new position.",
+        "On mobile/touch devices, touching the “No” button causes it to move away to a new position.",
+        "Each attempt results in a visibly different position (not stuck at the original location).",
+        "The “Yes” button remains stationary and clickable during all “No” dodge interactions."
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Update the “No” attempt message behavior so it shows a rotating set of confirmation-style messages such as “Are you sure?” (English text), and remove/avoid the incorrect “good choice” message.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "After no is clicked show different msg like arw you sure? \nRight now no is climed it showing good choice and no is not moving"
+        ]
+      },
+      "acceptanceCriteria": [
+        "After each “No” attempt, a message is shown above the buttons.",
+        "Messages change (rotate) on each subsequent attempt (no repeated single message due to state/closure issues).",
+        "User-facing message text is in English and includes at least one confirmation-style message (e.g., “Are you sure?”).",
+        "The message “good choice” is not displayed for “No” attempts."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not edit files under frontend/src/components/ui (Shadcn components are read-only).",
+    "Do not modify immutable hook paths listed in SYSTEM_CONTEXT (use safe alternatives if needed).",
+    "Keep the backend as a single Motoko actor; no backend changes are required for this fix."
+  ],
+  "nonGoals": [
+    "Adding new pages, routes, or backend persistence.",
+    "Changing the existing “Yes” success flow, success view content, or meme asset behavior beyond what is needed for the “No” interaction fix."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

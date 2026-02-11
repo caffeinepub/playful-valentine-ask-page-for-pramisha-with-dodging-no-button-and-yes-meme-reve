@@ -1,0 +1,54 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-11T03:35:37.149Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 2,
+    "implemented": 2,
+    "items": [
+      {
+        "id": "REQ-6",
+        "summary": "Fix the “No” button interaction so that every user attempt to click/tap/hover the “No” button reliably triggers a dodge/move to a new on-screen position (desktop and mobile).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/ValentineAskPage.tsx",
+          "frontend/src/hooks/useDodgingButton.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/ValentineAskPage.tsx",
+          "frontend/src/hooks/useDodgingButton.ts"
+        ]
+      },
+      {
+        "id": "REQ-7",
+        "summary": "Update the “No” attempt message behavior so it shows a rotating set of confirmation-style messages such as “Are you sure?” (English text), and remove/avoid the incorrect “good choice” message.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/hooks/useDodgingButton.ts",
+          "frontend/src/components/ValentineAskPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/hooks/useDodgingButton.ts",
+          "frontend/src/components/ValentineAskPage.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "build-template/README.md",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/components/ValentineAskPage.tsx",
+    "frontend/src/hooks/useDodgingButton.ts",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

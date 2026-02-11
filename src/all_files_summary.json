@@ -1,0 +1,18 @@
+{
+  "backend/main.mo": "Empty Motoko actor placeholder for backend.",
+  "feature_evidence.json": "Feature report linking dodging No button and rotating confirmation messages to their source files and components.",
+  "frontend-file-summaries.txt": "Prewritten summaries of key frontend files including components, hooks, and styling.",
+  "frontend/index.css": "Root-level Tailwind CSS variables and theme tokens for light/dark modes with color definitions.",
+  "frontend/index.html": "HTML entry point mounting the React app and loading main.tsx.",
+  "frontend/src/App.tsx": "Top-level component toggling between the ask page and success view.",
+  "frontend/src/components/SuccessView.tsx": "Success screen with animated hearts, meme image, romantic message, and footer attribution.",
+  "frontend/src/components/ValentineAskPage.tsx": "Interactive prompt with Yes button and a No button that dodges based on hook logic, showing rotating confirmation messages.",
+  "frontend/src/hooks/useActor.ts": "Hook creating and refreshing an authenticated or anonymous backend actor via React Query.",
+  "frontend/src/hooks/useDodgingButton.ts": "Hook computing random safe positions for the No button and cycling confirmation-style messages.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Context and hooks for managing Internet Identity login, storage, and auth client lifecycle.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder for future React Query hooks.",
+  "frontend/src/index.css": "Defines Tailwind layers, custom OKLCH color variables for light/dark themes, and utility animations and backgrounds like floating and heart effects.",
+  "frontend/src/main.tsx": "Bootstraps the React app with React Query and Internet Identity providers and loads global styles.",
+  "frontend/tailwind.config.js": "Configures Tailwind with custom colors, typography, animations, container settings, and extended theme values using CSS variables.",
+  "project_state.json": "Describes project state, features, and known issues for a Valentine-themed interactive webpage."
+}

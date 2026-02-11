@@ -1,0 +1,51 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Fix dodging “No” button reliability and rotate confirmation messages",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "summary": "Make the “No” button reliably dodge on every hover/tap attempt across desktop and mobile while keeping “Yes” stationary and clickable.",
+      "acceptanceCriteria": [
+        "On desktop, moving the mouse onto the “No” button causes it to move away to a new position.",
+        "On mobile/touch devices, touching the “No” button causes it to move away to a new position.",
+        "Each attempt results in a visibly different position (not stuck at the original location).",
+        "The “Yes” button remains stationary and clickable during all “No” dodge interactions."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ValentineAskPage.tsx",
+          "operation": "modify",
+          "description": "Update “No” interaction handlers to use unified Pointer Events (e.g., pointer enter/down) to ensure dodge triggers reliably on desktop and mobile; prevent duplicate firing on touch (touchstart+click) and keep the “Yes” button unaffected and stationary. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/hooks/useDodgingButton.ts",
+          "operation": "modify",
+          "description": "Improve dodge logic to always generate a new on-screen position within the viewport using actual button dimensions (via a passed ref/rect or measured size) and enforce a minimum movement distance from the previous position to avoid appearing stuck. Also remove state/closure pitfalls by using functional state updates or refs so rapid successive attempts still move correctly. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Replace the “No” attempt feedback with rotating, English confirmation-style messages (e.g., “Are you sure?”) and ensure no incorrect “good choice” message appears.",
+      "acceptanceCriteria": [
+        "After each “No” attempt, a message is shown above the buttons.",
+        "Messages change (rotate) on each subsequent attempt (no repeated single message due to state/closure issues).",
+        "User-facing message text is in English and includes at least one confirmation-style message (e.g., “Are you sure?”).",
+        "The message “good choice” is not displayed for “No” attempts."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/hooks/useDodgingButton.ts",
+          "operation": "modify",
+          "description": "Replace the current teasing message list with an English, confirmation-style rotating set (including at least “Are you sure?”), and implement message rotation using functional updates/refs to avoid repeated messages due to stale closure/state timing. Ensure no string like “good choice” is used for “No” attempts. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/ValentineAskPage.tsx",
+          "operation": "modify",
+          "description": "Ensure the UI displays the updated rotating confirmation message after every “No” attempt (above the buttons) and that rendering is driven by the hook state without introducing new routes/pages. Verify the component's usage instructions before implementing."
+        }
+      ]
+    }
+  ]
+}

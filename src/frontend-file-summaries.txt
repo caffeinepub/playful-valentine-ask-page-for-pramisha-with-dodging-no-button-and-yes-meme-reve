@@ -1,0 +1,9 @@
+{
+  "frontend/src/index.css": "Global styles with romantic pink/white OKLCH color palette, heart-themed background gradients, and subtle float/pulse animations for Valentine's Day aesthetic.",
+  "frontend/tailwind.config.js": "Extended Tailwind configuration with custom font families (Poppins display font), romantic color tokens, varied border radii (xl, 2xl, 3xl), custom romantic shadows, and fade-in/slide-up animations.",
+  "frontend/src/App.tsx": "Main app component managing state between the Valentine ask page and success view, with romantic hearts background applied globally.",
+  "frontend/src/components/ValentineAskPage.tsx": "Interactive Valentine ask page featuring prominent Yes/No buttons with unified pointer event handlers, floating heart decorations, dodging No button behavior with confirmation messages, and attempt counter.",
+  "frontend/src/components/SuccessView.tsx": "Celebratory success view displaying the romantic meme image, animated hearts, sweet message for Pramisha, and footer with caffeine.ai attribution.",
+  "frontend/src/hooks/useDodgingButton.ts": "Custom hook managing the dodging No button logic with confirmation-style messages (e.g., \"Are you sure?\"), using refs to avoid stale closures, ensuring minimum movement distance, and cycling through 15 rotating messages on each dodge attempt.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for React Query hooks (intentionally minimal as this Valentine page uses only local state without backend queries)."
+}

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Playful interactive Valentine webpage for Pramisha: asks her to be your Valentine with Yes/No buttons, where No dodges the cursor and shows fun messages; clicking Yes reveals a romantic pink/white themed meme.",
+  "architectural_notes": [],
+  "known_issues": [
+    "Bug: Clicking/attempting to click the “No” button does not trigger the dodge/move behavior.",
+    "Bug: “No” button shows an incorrect message (“good choice”) instead of rotating teasing confirmations like “are you sure?”."
+  ],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-create-a-single-page-valentine-ask-experience-that-asks-pramisha-to-be-the-user-s-valentine-with-two-prominent-buttons-yes-and-no-and-all-user-facing-text-written-in-english",
+      "title": "Create a single-page Valentine “ask” experience that asks Pramisha to be the user’s Valentine, with two prominent buttons: “Yes” and “No”, and all user-facing text written in English.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-playful-no-button-interaction-where-the-no-button-dodges-the-cursor-or-touch-press-and-displays-a-rotating-set-of-fun-teasing-messages-each-time-the-user-attempts-to-click-tap-no",
+      "title": "Implement a playful “No” button interaction where the “No” button dodges the cursor (or touch/press) and displays a rotating set of fun, teasing messages each time the user attempts to click/tap “No”.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-when-the-user-clicks-yes-switch-the-ui-into-a-celebratory-success-state-that-reveals-a-romantic-pink-and-white-themed-meme-image-on-the-page-along-with-a-short-celebratory-message",
+      "title": "When the user clicks “Yes”, switch the UI into a celebratory success state that reveals a romantic, pink-and-white themed meme image on the page along with a short celebratory message.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-coherent-playful-romantic-visual-theme-pink-white-palette-heart-cupid-motifs-friendly-typography-and-light-animations-consistently-across-the-page-without-introducing-new-product-features",
+      "title": "Apply a coherent, playful romantic visual theme (pink/white palette, heart/cupid motifs, friendly typography, and light animations) consistently across the page without introducing new product features.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-the-generated-meme-image-as-a-static-frontend-asset-under-frontend-public-assets-generated-and-render-it-directly-from-the-frontend-do-not-fetch-it-from-the-backend",
+      "title": "Add the generated meme image as a static frontend asset under frontend/public/assets/generated and render it directly from the frontend (do not fetch it from the backend).",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-fix-the-no-button-interaction-so-that-every-user-attempt-to-click-tap-hover-the-no-button-reliably-triggers-a-dodge-move-to-a-new-on-screen-position-desktop-and-mobile",
+      "title": "Fix the “No” button interaction so that every user attempt to click/tap/hover the “No” button reliably triggers a dodge/move to a new on-screen position (desktop and mobile).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-no-attempt-message-behavior-so-it-shows-a-rotating-set-of-confirmation-style-messages-such-as-are-you-sure-english-text-and-remove-avoid-the-incorrect-good-choice-message",
+      "title": "Update the “No” attempt message behavior so it shows a rotating set of confirmation-style messages such as “Are you sure?” (English text), and remove/avoid the incorrect “good choice” message.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a browser-friendly Valentine ask webpage (HTML/CSS/JS) for Pramisha with Yes/No buttons",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Implement a No button that dodges the cursor and displays playful messages on failed No attempts",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "On Yes click, show a romantic pink/white themed meme on the page",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Playful Valentine ask page for Pramisha with dodging No button and Yes meme reveal",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

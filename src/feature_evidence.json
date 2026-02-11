@@ -1,0 +1,43 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-fix-the-no-button-interaction-so-that-every-user-attempt-to-click-tap-hover-the-no-button-reliably-triggers-a-dodge-move-to-a-new-on-screen-position-desktop-and-mobile",
+      "featureTitle": "Fix the “No” button interaction so that every user attempt to click/tap/hover the “No” button reliably triggers a dodge/move to a new on-screen position (desktop and mobile).",
+      "files": [
+        "frontend/src/components/ValentineAskPage.tsx",
+        "frontend/src/hooks/useDodgingButton.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-update-the-no-attempt-message-behavior-so-it-shows-a-rotating-set-of-confirmation-style-messages-such-as-are-you-sure-english-text-and-remove-avoid-the-incorrect-good-choice-message",
+      "featureTitle": "Update the “No” attempt message behavior so it shows a rotating set of confirmation-style messages such as “Are you sure?” (English text), and remove/avoid the incorrect “good choice” message.",
+      "files": [
+        "frontend/src/components/ValentineAskPage.tsx",
+        "frontend/src/hooks/useDodgingButton.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
